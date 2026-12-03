@@ -3981,15 +3981,6 @@
 3346C
 3346D
 
-# Seal
-/country
-/prefix u
-/range 3D000 3D002
-
-/country ORERASE
-/prefix unstable-u
-/range 3D003 3D030
-
 # Khitan: 5 new chars
 /country
 /prefix u
