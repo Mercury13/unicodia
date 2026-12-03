@@ -41,10 +41,9 @@
 /range 2F00 2FD5
 
 
-
-
-/country ORERASE
-/prefix unstable-u
+# Jurchen
+/country
+/prefix u
 /range 191A0 191D2
 
 
@@ -3993,7 +3992,7 @@
 
 # Khitan: 5 new chars
 /country
-/prefix unstable-u
+/prefix u
 /range 18CD6 18CDA
 
 
