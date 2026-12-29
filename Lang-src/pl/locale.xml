@@ -45,7 +45,7 @@
 		<font hiero-bigger="0" allow-italic="1" />
 		<icons sort-az="sort_AZ" />
 	</design>
-	<num-format dec-point="," thou-point="&#160;" thou-min-length="5" thou-min-length-dense="5">
+	<num-format dec-point="," thou-point=" " thou-min-length="5" thou-min-length-dense="5">
 		<imprecise>
 			<fmt shift="0" text="{1} osób" frac="never" />
 			<fmt shift="3" text="{1}&#160;tys." frac="avoid" />
@@ -69,7 +69,9 @@
 	<ordinal-rules />
 	<peculiarities still-uses-burmese="1" />
 	<punctuation key-value-colon=": " uniform-comma=", " semicolon="; "
-			left-paren="(" right-paren=")" indent-ellip="…"
+			left-paren="(" right-pare<ren src="ru" dest="uk" />n=")" indent-ellip="…"
 			range="…" year-range="–" to="&#160;→ " />
-	<rename-altcode />
+	<rename-altcode>
+		<ren src="ce" dest="pl" />
+	</rename-altcode>
 </locale>

@@ -266,6 +266,7 @@ def exportFull(indir : str, fname : str, tech : str, outdir : str,
 def exportAll(indir : str, outdir : str, qtdir : str, isRelease : bool):
     exportFull(indir, 'en.uorig', 'English',   outdir, True,  None,  isRelease)
     exportFull(indir, 'ja.utran', 'Japanese',  outdir, False, qtdir, isRelease)
+    exportFull(indir, 'pl.utran', 'Polish',    outdir, False, qtdir, isRelease)
     exportFull(indir, 'ru.utran', 'Russian',   outdir, True,  qtdir, isRelease)
     exportFull(indir, 'tr.utran', 'Turkish',   outdir, False, qtdir, isRelease)
     exportFull(indir, 'uk.utran', 'Ukrainian', outdir, True,  qtdir, isRelease)

@@ -211,6 +211,13 @@
 @%UTRANSL% lang-src\ja.utran -update -build:%DIR_JA%
 @copy %QTDIR%\translations\qtbase_ja.qm %DIR_JA%
 @rem ...
+@rem Polish
+@set DIR_PL=%DEPLOY%\Languages\Polish
+@md %DIR_PL%
+@copy lang-src\pl\locale.xml %DIR_PL%
+@%UTRANSL% lang-src\pl.utran -update -build:%DIR_PL%
+@copy %QTDIR%\translations\qtbase_pl.qm %DIR_PL%
+@rem ...
 @rem Russian, known
 @set DIR_RU=%DEPLOY%\Languages\Russian
 @md %DIR_RU%
