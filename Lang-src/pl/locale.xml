@@ -139,7 +139,7 @@
 	<ordinal-rules />
 	<peculiarities still-uses-burmese="1" />
 	<punctuation key-value-colon=": " uniform-comma=", " semicolon="; "
-			left-paren="(" right-pare<ren src="ru" dest="uk" />n=")" indent-ellip="…"
+			left-paren="(" right-paren=")" indent-ellip="…"
 			range="…" year-range="–" to="&#160;→ " />
 	<rename-altcode>
 		<ren src="ce" dest="pl" />
