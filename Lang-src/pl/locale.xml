@@ -145,10 +145,3 @@
 		<ren src="ce" dest="pl" />
 	</rename-altcode>
 </locale>
-m-comma=", " semicolon="; "
-			left-paren="(" right-paren=")" indent-ellip="…"
-			range="…" year-range="–" to="&#160;→ " />
-	<rename-altcode>
-		<ren src="ce" dest="pl" />
-	</rename-altcode>
-</locale>
