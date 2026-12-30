@@ -932,21 +932,7 @@ FFFD......: NotoSerif-Regular
 13440.......: [Abbreviation]
 13441..13455: UnicodiaSesh
 == Egyptian Hieroglyphs Extended-A
-13460..13800: UnicodiaSesh
-13801..13803: NewGardiner
-13804..138D8: UnicodiaSesh
-138D9.......: NewGardiner
-138DA..138E2: UnicodiaSesh
-138E3, 138E4: NewGardiner
-138E5..138E7: UnicodiaSesh
-138E8.......: NewGardiner
-138E9..13907: UnicodiaSesh
-13908.......: NewGardiner
-13909..1390E: UnicodiaSesh
-1390F.......: NewGardiner
-13910..1392A: UnicodiaSesh
-1392B, 1392C: NewGardiner
-1392D..13990: UnicodiaSesh
+13460..13990: UnicodiaSesh
 13991.......: NewGardiner
 13992..13996: UnicodiaSesh
 13997, 13998: NewGardiner
@@ -1488,15 +1474,7 @@ FFFD......: NotoSerif-Regular
 == Jurchen
 18E00..19191: UFSTangutFixup
 == Jurchen Radicals
-191A0..191A7: UnicodiaHan
-191A8..191AF: UFSTangutFixup
-191B0.......: UnicodiaHan
-191B1..191B4: UFSTangutFixup
-191B5..191BB: UnicodiaHan
-191BC, 191BD: UFSTangutFixup
-191BE, 191BF: UnicodiaHan
-191C0..191CC: UFSTangutFixup
-191CD..191D2: UnicodiaHan
+191A0..191D2: UnicodiaHan
 == Kana Extended-B
 1AFF0..1AFFE: UnicodiaHan
 == Kana Supplement
@@ -26804,8 +26782,8 @@ FFFD......: NotoSerif-Regular
 2F887..2F88A: UnicodiaHan
 2F88B, 2F88C: BabelStoneHanBasic
 2F88D.......: UnicodiaHan
-2F88E, 2F88F: BabelStoneHanBasic
-2F890..2F894: UnicodiaHan
+2F88E.......: BabelStoneHanBasic
+2F88F..2F894: UnicodiaHan
 2F895.......: BabelStoneHanBasic
 2F896, 2F897: UnicodiaHan
 2F898.......: BabelStoneHanBasic
@@ -26827,8 +26805,8 @@ FFFD......: NotoSerif-Regular
 2F8B3.......: BabelStoneHanBasic
 2F8B4.......: UnicodiaHan
 2F8B5.......: BabelStoneHanBasic
-2F8B6, 2F8B7: UnicodiaHan
-2F8B8..2F8BA: BabelStoneHanBasic
+2F8B6..2F8B8: UnicodiaHan
+2F8B9, 2F8BA: BabelStoneHanBasic
 2F8BB.......: UnicodiaHan
 2F8BC.......: BabelStoneHanBasic
 2F8BD.......: UnicodiaHan
@@ -26857,8 +26835,8 @@ FFFD......: NotoSerif-Regular
 2F8F1..2F8F4: BabelStoneHanBasic
 2F8F5.......: UnicodiaHan
 2F8F6, 2F8F7: BabelStoneHanBasic
-2F8F8, 2F8F9: UnicodiaHan
-2F8FA, 2F8FB: BabelStoneHanBasic
+2F8F8..2F8FA: UnicodiaHan
+2F8FB.......: BabelStoneHanBasic
 2F8FC..2F903: UnicodiaHan
 2F904.......: BabelStoneHanBasic
 2F905, 2F906: UnicodiaHan
