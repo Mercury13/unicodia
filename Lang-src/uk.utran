@@ -13,6 +13,7 @@
   </format>
   <group id="Common">
    <group id="Mon">
+    <au-cmt>LOWER case</au-cmt>
     <text id="1">
      <orig>January {1}</orig>
      <transl>січень {1}</transl>
@@ -11688,7 +11689,7 @@
      <orig>
       <p>The Unicode Consortium routinely rejects encoding [[pt:emoji|emoji]], fewer than a quarter are actually released, and folks are surprisingly creative in combining emoji ({{em|💦&amp;#8288;🔌&amp;#8288;🔥}} = utility bills). Flags and texts are no{{_}}longer encoded.</p>
       <p />
-      <p>Two fictional scripts are rejected: ''Aiha'' by Ursula Le Guin and ''Klingon'' from the ''Star Trek'' series. But ''Tengwar'' and ''Cirth'' invented by John Tolkien are en route to encoding.</p>
+      <p>Two fictional scripts are rejected: ''Aiha'' by Ursula Le Guin and ''Klingon'' from the ''Star Trek'' series. ''Tengwar'' and ''Cirth'' invented by John Tolkien are probably rejected too as of 2027 (though were en route to encoding for several years).</p>
       <p />
       <p>The [[pk:101D0|Phaistos Disc]] was encoded for some reason, but three other unexplored scripts were rejected. Undeciphered but well-enough explored scripts like [[ps:Cpmn|Cypro-Minoan]] and Indus may eventually be encoded.</p>
       <p />
@@ -11697,7 +11698,7 @@
      <transl>
       <p>Консорціум Юнікоду постійно відмовляє у кодуванні [[pt:emoji|емодзі]], не{{_}}більше чверті доходять до випуску, до того ж народ показує дивну креативність у комбінуванні емодзі ({{em|💦&amp;#8288;🔌&amp;#8288;🔥}} = комунальні платежі). Більше не{{_}}кодуються прапори і написи.</p>
       <p />
-      <p>Відмовлені дві вигадані писемності{{-}}''айха'' за авторством Урсули ле Ґуїн та ''клінгонська'' з серіалу «Зоряний шлях». А ось ''тенгвар'' та ''кірт'', що належать Джону Толкіну, на шляху до кодування.</p>
+      <p>Відмовлені дві вигадані писемності{{-}}''айха'' за авторством Урсули ле Ґуїн та ''клінгонська'' з серіалу «Зоряний шлях». ''Тенгвар'' та ''кірт'', що належать Джону Толкіну, ймовірно, також відмовлені на 2027 (хоча кілька років були на шляху до кодування).</p>
       <p />
       <p>Незрозуміло, чому був закодований [[pk:101D0|Фестський диск]]{{-}}але три інших невивчених писемності одержали відмову. Нерозшифровані, але достатньо вивчені писемності на кшталт [[ps:Cpmn|кіпро-мінойської]] або індської мають право на кодування.</p>
       <p />
