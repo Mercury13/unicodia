@@ -14,6 +14,8 @@
 		<blk start="0500"  /><!-- Cyrl ex -->
 		<blk start="0750"  /><!-- Arab ex -->
 		<blk start="18B0"  /><!-- Cans ex -->
+		<blk start="27C0"  /><!-- Math A -->
+		<blk start="2980"  /><!-- Math B -->
 		<blk start="2D00"  /><!-- Geor ex -->
 		<blk start="2E80"  /><!-- CJK radicals supplement -->
 		<blk start="30A0"  /><!-- Katakana -->
@@ -38,7 +40,10 @@
 		<blk start="1B130" /><!-- Small kana extension -->
 		<blk start="1BCA0" /><!-- Shorthand format controls -->
 		<blk start="1D200" /><!-- Ancient Greek music notation -->
+		<blk start="1D400" /><!-- Math alnum -->
 		<blk start="1F650" /><!-- Ornamental dingbats -->
+		<blk start="1F900" /><!-- Emoji ex -->
+		<blk start="1FA70" /><!-- Emoji A -->
 	</ellipsis>
 	<wiki-templates>
 		<!-- 12{{.}}345 → 12, narrow NBSP, 345 (unused for now with {{n|12345}}) -->
