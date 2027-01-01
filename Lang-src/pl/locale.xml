@@ -10,12 +10,17 @@
 	</alpha-sort>
 	<alpha-fixup />
 	<ellipsis text="…">
+		<blk start="0080"  /><!-- Latin-1 -->
+		<blk start="0500"  /><!-- Cyrl ex -->
+		<blk start="0750"  /><!-- Arab ex -->
 		<blk start="18B0"  /><!-- Cans ex -->
+		<blk start="2D00"  /><!-- Geor ex -->
 		<blk start="2E80"  /><!-- CJK radicals supplement -->
 		<blk start="30A0"  /><!-- Katakana -->
 		<blk start="31F0"  /><!-- Katakana phonetic -->
 		<blk start="A490"  /><!-- Yiii radicals -->
 		<blk start="AC00"  /><!-- Hangul syllables -->
+		<blk start="10080" /><!-- Linb syllabary -->
 		<blk start="10100" /><!-- Aegean numbers -->
 		<blk start="10140" /><!-- Ancient Greek numbers -->
 		<blk start="111E0" /><!-- Sinhala archaic numbers -->
