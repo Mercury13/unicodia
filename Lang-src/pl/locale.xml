@@ -53,7 +53,7 @@
 			<fmt shift="9" text="{1}&#160;mld" frac="prefer" />
 		</imprecise>
 		<moreless less="&lt;{1}" more="&gt;{1}" phase="num" />
-		<percent inverse="0" space="0" />
+		<percent inverse="0" space="1" />
 	</num-format>
 	<!-- Polish: one = exactly 1 (1 znak, but 21 znaków);
 			few = ends in 2…4 except 12…14 (2 znaki, 22 znaki, 112 znaków);
